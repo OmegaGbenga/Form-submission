@@ -1,0 +1,129 @@
+ /* <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> */
+  body{
+   
+    background-color: teal;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+  }
+  .form-container{
+    width: 700px;
+    height: 650px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: space-evenly;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  input:focus{    
+  outline: none;          
+  border: 2px solid teal; 
+  box-shadow: 0 0 5px rgba(0,128,128,0.5);
+}
+  .form-container h3{
+    height: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(6, 85, 85);
+  }
+  .name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 10px;
+    
+  }
+   .name input{
+    height: 30px;
+    width: 250px;
+
+    border-radius: 5px;
+    background: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+  
+   }
+   .email{
+    width: 695px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: Arial, Helvetica, sans-serif;
+   
+   }
+   p{
+    font-size: 10px;
+   }
+   .queries {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+   }
+   .btn-div{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    cursor: pointer;
+   }
+    .queries button{
+        height: 40px;
+        width: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        gap: 10px;
+        background-color: white;
+        border: rgb(92, 178, 178) 2px solid;
+        border-radius: 5px;
+        color: gray;
+        cursor: pointer;
+    }
+    .message-box {
+  width: 600px;       
+  height: 120px;    
+  resize: vertical; 
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.consent{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+.submit{
+    width: 680px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    background-color: teal;
+    border: none;
+    color: white;
+    cursor: pointer;
+    
+}
+.submit:hover{
+    background-color: rgb(2, 68, 68);
+    color-scheme: #fff;
+    font-weight: 700;
+}
+.error{
+    color: red;
+    display:none;
+}
